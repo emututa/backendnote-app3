@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    /* Language & Environment */
+    "target": "ES2020", // Modern JS features
+    "module": "commonjs", // Node.js compatible modules
+    "moduleResolution": "node", // Resolve like Node.js
+
+    /* Paths */
+    "rootDir": "./src", // Your TS source code
+    "outDir": "./dist", // Compiled JS output
+
+    /* Type Checking */
+    "strict": true, // Enable all strict type checks
+    "esModuleInterop": true, // Allow default imports from CJS modules
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true, // Faster builds, skip .d.ts checks
+    "ignoreDeprecations": "6.0", // Silence TS 6 deprecation warnings
+
+    /* Extras */
+    "resolveJsonModule": true, // Import .json files
+    "types": ["node"] // Load Node.js typings
+  },
+  "include": ["src", "index.ts"], // Compile all TS in src/
+  "exclude": ["node_modules", "dist"] // Ignore dependencies & build output
+}
