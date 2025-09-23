@@ -6,7 +6,7 @@
     "moduleResolution": "node", // Resolve like Node.js
 
     /* Paths */
-    "rootDir": "./src", // Your TS source code
+    "rootDir": "index.ts", // Your TS source code
     "outDir": "./dist", // Compiled JS output
 
     /* Type Checking */
